@@ -1,4 +1,4 @@
-Monke, also known as BOLT65: Role= Head Developer of pack coded many .bat, .vbs and some exe's
+LynxCyberHax: Role= Head Developer of pack coded many .bat, .vbs and some exe's
 
 Felix, Role= Senior Dev: Created/Added Virus creation tools
 
