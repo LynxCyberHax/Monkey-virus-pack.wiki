@@ -1,4 +1,4 @@
-LynxCyberHax: Role= Head Developer of pack coded many .bat, .vbs and some exe's
+LynxCyberHax, Also Known as Monkee: Role= Head Developer of pack coded many .bat, .vbs and some exe's
 
 Felix, Role= Senior Dev: Created/Added Virus creation tools
 
